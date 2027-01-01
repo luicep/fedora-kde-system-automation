@@ -1,0 +1,15 @@
+{
+  "description": "Source-bound excerpts, not entire original artifacts. Original member hashes identify the inspected source, not this derived file. Private source locations retained in the review register.",
+  "excerpts": [
+    {
+      "source_id": "F04",
+      "source_member_sha256": "26b9652df2f6146b9790455013c6812800150dbabfdf95fa62096e0231ce3b70",
+      "representation": "selected original fields or verbatim text; other fields omitted",
+      "excerpt": [
+        "**169/169 MIME associations verified**, 20 protective settings configured, 23 optional preferences handled",
+        "Local isolated tests passed (**14/14**, including three real-archive integration cases)"
+      ],
+      "note": "Original project documentation; not a machine receipt."
+    }
+  ]
+}

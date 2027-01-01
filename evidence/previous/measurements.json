@@ -1,0 +1,21 @@
+{
+  "inventory": {
+    "inventory_rows": 4713,
+    "rpm_packages": 3342,
+    "systemd_rows": 638,
+    "sources": [
+      "F01",
+      "F02",
+      "F03"
+    ]
+  },
+  "reported_configuration_checks": {
+    "mime_associations_verified": 169,
+    "protective_settings": 20,
+    "optional_preferences": 23,
+    "isolated_asset_tests_passed": 14,
+    "isolated_asset_tests_total": 14,
+    "source": "F04",
+    "qualification": "repository report, not rerun or original terminal receipt"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "source_reference": "Private workstation automation project documentation",
+    "git_blob_sha": "064604c0984e75638635a89b9e2c527bc099187d",
+    "public_evidence_path": "evidence/workstation-checks.json",
+    "summary": [
+      "The full workstation migration coordinator was a research and specification project, not a completed single-command reinstall.",
+      "Reported VS Code Flatpak setup: 169/169 MIME associations, 20 protective settings, 23 optional preferences; historical user terminal results, not GitHub tests.",
+      "Historical portable asset installer tests: 14/14 isolated cases including three real-archive integrations; inspection, staging, idempotency and targeted rollback were tested separately from full workstation migration.",
+      "Portable installer design included inspect, plan, approval-gated install, file verification and receipt-based undo without root or compositor restart."
+    ],
+    "qualification": "Sanitized summary of historical private documentation; the source blob fingerprint is unchanged. Not an independently rerun historical workload."
+  }
+]

@@ -1,0 +1,107 @@
+{
+  "current_rpm_count": 3867,
+  "offline_test_run": {
+    "actual_archive_integration_requested": false,
+    "counts": {
+      "ok": 11,
+      "skipped": 3
+    },
+    "exit_code": 0,
+    "scope": "Exact reviewed source, temporary home; no desktop activation. Output restricted to case names/results.",
+    "tests": [
+      {
+        "result": "ok",
+        "test": "test_inventory_tracks_file_hash_and_symlink"
+      },
+      {
+        "result": "ok",
+        "test": "test_known_hashes_are_pinned"
+      },
+      {
+        "result": "ok",
+        "test": "test_no_archive_block"
+      },
+      {
+        "result": "ok",
+        "test": "test_no_native_effect_or_unpinned_wallpaper"
+      },
+      {
+        "result": "ok",
+        "test": "test_no_user_changes_without_approval"
+      },
+      {
+        "result": "ok",
+        "test": "test_refuse_archive_traversal_path"
+      },
+      {
+        "result": "ok",
+        "test": "test_refuse_overwrite_a_changed_receipt"
+      },
+      {
+        "result": "ok",
+        "test": "test_refuse_symlinked_installed_tree"
+      },
+      {
+        "result": "ok",
+        "test": "test_tar_escape_symlink"
+      },
+      {
+        "result": "ok",
+        "test": "test_zip_missing_metadata"
+      },
+      {
+        "result": "ok",
+        "test": "test_zip_paths_and_metadata"
+      },
+      {
+        "result": "skipped",
+        "test": "test_real_archives_signature_and_member_validation"
+      },
+      {
+        "result": "skipped",
+        "test": "test_real_cursor_install_repeat_undo_with_preexisting_theme"
+      },
+      {
+        "result": "skipped",
+        "test": "test_real_fish_install_reinstall_undo_and_preserve_user_edits"
+      }
+    ]
+  },
+  "original_asset_hash_matches": {
+    "NECRO-V33.8-MotionFlowEdgeVeil-OFFLINE-VERIFIED.tar.gz": false,
+    "ascii-fish-drift-v7.8-plasma6.zip": true
+  },
+  "rollback_receipts": [],
+  "source_files": [
+    {
+      "bytes": 20933,
+      "matches_reviewed_blob": true,
+      "modified": "2026-10-10T12:33:31-04:00",
+      "path": "tools/portable_assets.py",
+      "sha256": "60aa82a736fe0eecae52f3fbc94f8d79ec3d2f5b90b99324464eee5e67b6d4d9"
+    },
+    {
+      "bytes": 6224,
+      "matches_reviewed_blob": true,
+      "modified": "2026-10-10T12:33:31-04:00",
+      "path": "tests/test_portable_assets.py",
+      "sha256": "5af21896d9c91ab33d2578136b95c51ce4f00a4cad3190aa9a2c13418eb090fc"
+    },
+    {
+      "bytes": 732,
+      "matches_reviewed_blob": null,
+      "modified": "2026-10-10T02:10:43-04:00",
+      "path": "tools/verify.sh",
+      "sha256": "df67b85e2e888453830872dc98768ecdc9aa82cb4faa1769d44a13540efe585c"
+    },
+    {
+      "bytes": 12481,
+      "matches_reviewed_blob": null,
+      "modified": "2026-10-10T02:03:32-04:00",
+      "path": "applications/vscode/fedora_kde_vscode_complete_setup.sh",
+      "sha256": "8d2e25be0d9b0676279f8e0b040ff65f3e5e9f115cafc4ae85bb957d271ad225"
+    }
+  ],
+  "source_head": "7673dfc9f766974b899767c0c5e02c3c826a0a6d",
+  "system_unit_file_count": 781
+}

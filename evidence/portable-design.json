@@ -1,0 +1,11 @@
+{
+  "source_sha256": "4e024f9b569849c00ef620736e31f5a1d5ee3bb4bbd72291dd8e938085a50aa4",
+  "date": "2026-10-10",
+  "scope": "Design authority, planning only; no machine changes claimed by this document.",
+  "verbatim_selected_lines": [
+    "- **Immutable source**: original upstream/archive untouched; a small **wrapper** chooses the safe user-level install path. Builds of NECRO's native effect are a separately approved advanced procedure.",
+    "- **Install stages**: first packages, then validated assets and plugin registration, then setting activation, then real session checks. No silent Plasma restart, forced logout, or session changes.",
+    "- **State/diff/receipt**: compare installed hash and active settings, timestamped local backup, changed-file manifest, rollback recipe, packages explicitly added, postcondition results; re-run is no-op if already correct.",
+    "- **Partial outcomes**: `ALREADY_CORRECT`, `PASS`, `DEFER_MISSING_SOURCE`, `DEFER_INCOMPATIBLE`, `FAIL`; never report full NECRO effect restored if only cursor works, or Application Wallpaper active unless an explicit app is selected and tested."
+  ]
+}

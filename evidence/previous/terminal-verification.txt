@@ -1,0 +1,22 @@
+Offline verification of collected evidence (not a live system test)
+PASS: evidence file integrity (4 files)
+Historical inventory: 4713 rows | 3342 RPMs | 638 systemd rows
+PASS: historical MIME count agrees with project report
+PASS: historical isolated test count agrees with project report
+Captured Flatpak VS Code settings:
+  files.autoSave = "afterDelay"
+  files.autoSaveDelay = 1000
+  files.hotExit = "onExitAndWindowClose"
+  window.restoreWindows = "all"
+  workbench.localHistory.enabled = true
+  workbench.localHistory.maxFileEntries = 100
+PASS: captured autosave delay = 1000 ms
+PASS: captured local history enabled, 100 entries
+Current captured MIME defaults:
+  text/plain -> org.kde.kate.desktop
+  application/json -> org.kde.kate.desktop
+  text/x-python -> no default returned
+  application/x-shellscript -> kitty-open.desktop
+  text/markdown -> org.kde.kate.desktop
+PASS: 3 comparable original source hashes match as recorded
+Historical check counts are project-reported; current sample is not a rerun.

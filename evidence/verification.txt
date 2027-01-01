@@ -1,0 +1,4 @@
+PASS: evidence integrity
+PASS: 11 passed / 3 skipped
+PASS: two exact reviewed blobs matched
+PASS: one of two pinned assets matched; integration not run

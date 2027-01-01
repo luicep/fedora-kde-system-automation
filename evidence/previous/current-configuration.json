@@ -1,0 +1,66 @@
+{
+  "source": "C01",
+  "observed_date_local": "2026-12-26",
+  "source_files": [
+    {
+      "file": "README.md",
+      "sha256": "26b9652df2f6146b9790455013c6812800150dbabfdf95fa62096e0231ce3b70",
+      "bytes": 10890,
+      "matches_earlier_collected_source": true
+    },
+    {
+      "file": "fedora_kde_vscode_complete_setup.sh",
+      "sha256": "8d2e25be0d9b0676279f8e0b040ff65f3e5e9f115cafc4ae85bb957d271ad225",
+      "bytes": 12481,
+      "matches_earlier_collected_source": true
+    },
+    {
+      "file": "verify.sh",
+      "sha256": "df67b85e2e888453830872dc98768ecdc9aa82cb4faa1769d44a13540efe585c",
+      "bytes": 732,
+      "matches_earlier_collected_source": true
+    },
+    {
+      "file": "portable_assets.py",
+      "sha256": "60aa82a736fe0eecae52f3fbc94f8d79ec3d2f5b90b99324464eee5e67b6d4d9",
+      "bytes": 20933,
+      "top_level_symbols": [
+        "Blocked",
+        "sha256_file",
+        "components",
+        "default_home",
+        "xdg_data_home",
+        "targets",
+        "source_path",
+        "validate_host",
+        "member_path",
+        "validate_zip",
+        "validate_tar",
+        "safe_unpack",
+        "inventory_tree",
+        "plan",
+        "apply",
+        "verify",
+        "undo",
+        "main"
+      ],
+      "matches_earlier_collected_source": false
+    }
+  ],
+  "flatpak_vscode_selected_settings": {
+    "files.autoSave": "afterDelay",
+    "files.autoSaveDelay": 1000,
+    "files.hotExit": "onExitAndWindowClose",
+    "window.restoreWindows": "all",
+    "workbench.localHistory.enabled": true,
+    "workbench.localHistory.maxFileEntries": 100
+  },
+  "mime_defaults_sample": {
+    "text/plain": "org.kde.kate.desktop",
+    "application/json": "org.kde.kate.desktop",
+    "text/x-python": null,
+    "application/x-shellscript": "kitty-open.desktop",
+    "text/markdown": "org.kde.kate.desktop"
+  },
+  "qualification": "Read-only current state, not a rerun of historical QA; original collected source hash compared where available."
+}
